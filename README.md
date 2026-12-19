@@ -1,5 +1,10 @@
 # Ayyoon AI Assistant
 
+[![Streamlit App](https://streamlit.io)](https://streamlit.app)
+
+🚀 **[Live Demo: Open Ayyoon AI Assistant](https://streamlit.app)**
+
+
 I built Ayyoon AI Assistant to have a fast, practical chatbot that handles multiple languages naturally and pulls live information from the web when needed. It runs on Streamlit, uses LangChain for tool routing, and is powered by Google's Gemini model.
 
 ## What it does
